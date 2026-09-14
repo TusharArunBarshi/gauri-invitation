@@ -187,7 +187,7 @@ export default function EventSection() {
                     fontFamily: "var(--font-devanagari-sans)",
                   }}
                 >
-                  अंतिम दिवस
+                  दुसरा दिवस
                 </p>
 
                 <h3
