@@ -130,7 +130,7 @@ export default function EventSection() {
                     fontFamily: "var(--font-devanagari-serif)",
                   }}
                 >
-                  गौरी दर्शन
+                  गौरी पूजन
                 </p>
 
                 <p
